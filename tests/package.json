@@ -1,0 +1,13 @@
+{
+  "name": "fullpage-screenshot-ext-tests",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "http-server": "^14.1.1",
+    "pngjs": "^7.0.0"
+  }
+}
