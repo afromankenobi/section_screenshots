@@ -1,0 +1,16 @@
+# Test dependencies and artifacts
+tests/node_modules/
+tests/playwright-report/
+tests/test-results/
+test-results/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Chrome extension: don't commit packed builds
+*.crx
+*.pem
